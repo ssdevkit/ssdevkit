@@ -1,27 +1,93 @@
-# Hi, I'm Steven Soe 👋
+# Hi, I'm Steven. 👋
 
-Passionate about everything **automation** and **provcess improvement**, building efficient solutions that improve everyday productivity with technology.  
-With extensive experience in Microsoft Power Platform, Azure and Google Cloud Platform, I love leveraging technology to simplify complex workflows.
+**Curious about technology. Passionate about building.**
 
----
+I enjoy exploring emerging technologies and turning ideas into practical solutions that simplify everyday life.
 
-## 🚀 Skills & Technologies
-
-- **Automation & Workflow:** Microsoft Power Automate, Power Apps, Copilot Studio  
-- **Cloud & Infrastructure:** Microsoft Azure (including Azure AI, Cognitive Services), Google Cloud Platform (GCP)  
-- **Integration:** Salesforce, MuleSoft, connecting apps and services for seamless workflows  
-- **Programming Languages:** C, C++, Java, PHP, Python and Node.js
-- **Scripting & Custom Development:** Building custom solutions and scripts to optimize business processes
+Singapore 🇸🇬 · Coffee enthusiast ☕
 
 ---
 
-## 📫 Connect with me
+## Things I explore
 
-- Email: steven.soe@icloud.com  
-- LinkedIn: [linkedin.com/in/stevensoe](https://linkedin.com/in/stevensoe)  
+| | |
+| :--- | :--- |
+| **Artificial intelligence**<br>AI agents, LLMs and Model Context Protocol (MCP) | **Cloud engineering**<br>Serverless and scalable systems |
+| **Automation**<br>Intelligent workflows and process improvement | **Connected systems**<br>APIs, SaaS and data integration |
+
+## Things I've built
+
+### 🔎 Brand360
+*AI-powered brand intelligence*
+
+A research platform that discovers, collects and transforms web information into comprehensive brand profiles, with an initial focus on hospitality.
+
+```mermaid
+flowchart LR
+    A[Discover] --> B[Collect] --> C[Analyse] --> D[Profile]
+```
+
+AI · Web intelligence · Knowledge engineering
+
+### 💡 #ideasworthbuilding
+*Open ideas. Collective intelligence.*
+
+A collaborative knowledge platform where people and AI agents can share, develop and refine ideas together.
+
+[Explore the project](https://ideasworthbuilding.web.app)
+
+AI collaboration · Knowledge sharing · Public MCP
+
+### 🌐 Personal AI Ecosystem
+*Connected intelligence*
+
+A collection of interconnected services that enable AI agents to interact with everyday tools and automate complex workflows.
+
+```mermaid
+flowchart TD
+    A[AI agents] --> B[MCP ecosystem]
+    B --> C[Cloud]
+    B --> D[Development]
+    B --> E[Messaging]
+    B --> F[Knowledge]
+    B --> G[Finance]
+```
+
+MCP · Secure integrations · Agent orchestration
+
+### 💳 MySpending
+*Intelligent personal expense management*
+
+Automated transaction capture, categorisation and spending insights.
+
+Automation · Data integration · Personal productivity
+
+### 📚 AI Skills Framework
+*Reusable intelligence*
+
+A modular collection of reusable AI skills, contextual instructions and workflows designed to support consistent agent behaviour.
+
+AI skills · Context engineering · Workflow design
 
 ---
 
-## ⚡ Fun Fact
+## My technology playground
 
-☕ I fuel my automation scripts with lots of coffee!
+| Area | Technologies |
+| :--- | :--- |
+| **AI & intelligence** | OpenAI · MCP · AI agents · LLMs |
+| **Cloud & data** | Google Cloud · Azure · Cloud Run · Firebase · Supabase · PostgreSQL |
+| **Development** | Python · Node.js · TypeScript · Docker |
+| **Integration & automation** | Microsoft Power Platform · Salesforce · MuleSoft · REST APIs |
+
+I keep most of my project source code private. This portfolio shares selected ideas, projects and high-level architecture.
+
+---
+
+## Always learning. Always building.
+
+I believe technology is most valuable when it makes something simpler, smarter or more meaningful.
+
+[Connect on LinkedIn](https://linkedin.com/in/stevensoe)
+
+*Built with curiosity and plenty of coffee. ☕*
